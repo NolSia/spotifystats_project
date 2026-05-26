@@ -1,0 +1,21 @@
+# Node
+node_modules/
+package-lock.json
+npm-debug.log*
+.env
+.DS_Store
+
+# Build output
+dist/
+
+# Vite
+.vite/
+
+# Logs
+*.log
+
+# Optional npm cache
+.npm
+
+# OS files
+Thumbs.db
